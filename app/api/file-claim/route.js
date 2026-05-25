@@ -36,7 +36,7 @@ export async function POST(req) {
     // Send email via Resend
     const { data, error } = await resend.emails.send({
       from: 'Solid Run Express <noreply@solidrunexpress.com>',
-      to: process.env.EMAIL_TO || 'contact@solidrunexpress.com',
+      to: process.env.EMAIL_TO || 'solidrunexpress@gmail.com',
       replyTo: email,
       subject: `Claim Request from ${firstName} ${lastName}`,
       text: `

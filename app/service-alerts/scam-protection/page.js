@@ -12,7 +12,7 @@ const doList = [
   'Delete the message immediately without clicking any links',
   'Report the message to your phone carrier or email provider',
   'Go directly to solidrunexpress.com to track your package',
-  'Contact Solid Run Express support at contact@solidrunexpress.com if concerned',
+  'Contact Solid Run Express support at solidrunexpress@gmail.com if concerned',
   'Report suspected fraud to the FTC at ftc.gov/complaint',
 ];
 

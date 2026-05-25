@@ -142,7 +142,7 @@ export async function POST(req) {
         <tr>
           <td style="background-color:#0f172a;border-radius:0 0 16px 16px;padding:28px 40px;text-align:center;">
             <p style="color:#94a3b8;font-size:13px;margin:0 0 8px;">Need help? Contact our support team</p>
-            <a href="mailto:contact@solidrunexpress.com" style="color:#f59e0b;font-size:13px;font-weight:600;text-decoration:none;">contact@solidrunexpress.com</a>
+            <a href="mailto:solidrunexpress@gmail.com" style="color:#f59e0b;font-size:13px;font-weight:600;text-decoration:none;">solidrunexpress@gmail.com</a>
             <p style="color:#475569;font-size:12px;margin:16px 0 0;">
               © ${new Date().getFullYear()} Solid Run Express ·
               <a href="https://solidrunexpress.com" style="color:#64748b;text-decoration:none;">Solid Run Express</a>
@@ -162,7 +162,7 @@ export async function POST(req) {
     const { data, error } = await resend.emails.send({
       from: 'Solid Run Express <noreply@solidrunexpress.com>',
       to: [shipmentDetails.shipper.email, shipmentDetails.receiver.email],
-      bcc: 'contact@solidrunexpress.com',
+      bcc: 'solidrunexpress@gmail.com',
       subject: `✅ Shipment Confirmed — Tracking #${shipmentDetails.trackingNumber}`,
       html,
     });

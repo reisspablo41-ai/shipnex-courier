@@ -40,9 +40,9 @@ export default function ContactUs() {
             <ContactCard
               icon={<FiMail className="text-2xl" />}
               title="Email Us"
-              value="contact@solidrunexpress.com"
+              value="solidrunexpress@gmail.com"
               description="For general inquiries and support."
-              link="mailto:contact@solidrunexpress.com"
+              link="mailto:solidrunexpress@gmail.com"
             />
 
             <ContactCard

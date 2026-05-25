@@ -67,7 +67,7 @@ function page() {
               <p className="text-white/70 leading-relaxed mb-6 text-sm">
                 If you encounter any issues while submitting your request, please reach out to our global support team via email for immediate assistance.
               </p>
-              <a href="mailto:contact@solidrunexpress.com" className="inline-flex items-center gap-2 text-secondary font-bold hover:gap-3 transition-all underline underline-offset-8">
+              <a href="mailto:solidrunexpress@gmail.com" className="inline-flex items-center gap-2 text-secondary font-bold hover:gap-3 transition-all underline underline-offset-8">
                 Email Customer Support
               </a>
             </div>

@@ -68,7 +68,7 @@ const PdfExportButton = ({ data, formattedDate, currencySymbol = '$' }) => {
             pdf.text('SHIPMENT RECEIPT', pageWidth - margin, 12, { align: 'right' });
             pdf.setFontSize(8);
             pdf.setFont('helvetica', 'normal');
-            pdf.text('contact@solidrunexpress.com', pageWidth - margin, 19, { align: 'right' });
+            pdf.text('solidrunexpress@gmail.com', pageWidth - margin, 19, { align: 'right' });
             pdf.text(formattedDate || new Date().toLocaleDateString(), pageWidth - margin, 25, { align: 'right' });
 
             // Barcode (bottom of header, full-width white strip)
@@ -261,7 +261,7 @@ const PdfExportButton = ({ data, formattedDate, currencySymbol = '$' }) => {
             pdf.setTextColor(148, 163, 184);
             pdf.setFontSize(7);
             pdf.setFont('helvetica', 'normal');
-            pdf.text('System generated document. For inquiries contact contact@solidrunexpress.com', pageWidth / 2, footerY, { align: 'center' });
+            pdf.text('System generated document. For inquiries contact solidrunexpress@gmail.com', pageWidth / 2, footerY, { align: 'center' });
 
             // ── Open in browser ──────────────────────────────────────────
             const blob = pdf.output('blob');

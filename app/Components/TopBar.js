@@ -16,7 +16,7 @@ function TopBar() {
         <div className="border border-solid border-gray-500 rounded-full p-1 mr-2">
           <SiMinutemailer className="text-white " />
         </div>
-        <p className="text-white text-sm">contact@solidrunexpress.com</p>
+        <p className="text-white text-sm">solidrunexpress@gmail.com</p>
       </div>
     </div>
   );

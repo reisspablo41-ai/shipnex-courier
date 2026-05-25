@@ -24,7 +24,7 @@ function SupportFeatures() {
 
           <br />
           Or by email:
-          <span className="underline text-blue-800">contact@solidrunexpress.com</span>
+          <span className="underline text-blue-800">solidrunexpress@gmail.com</span>
         </div>
         <div className="w-[95%] mx-auto p-5">
           <FaCreditCard className="text-5xl my-5" />
@@ -35,7 +35,7 @@ function SupportFeatures() {
           </ButtonBigTransparent> */}
           <br />
           Or by email:
-          <span className="underline text-blue-800">contact@solidrunexpress.com</span>
+          <span className="underline text-blue-800">solidrunexpress@gmail.com</span>
         </div>
         <div className="w-[95%] mx-auto p-5">
           <HiChatBubbleBottomCenterText className="text-5xl my-5" />
@@ -46,7 +46,7 @@ function SupportFeatures() {
           </ButtonBigTransparent> */}
           <br />
           Or by email:
-          <span className="underline text-blue-800">contact@solidrunexpress.com</span>
+          <span className="underline text-blue-800">solidrunexpress@gmail.com</span>
         </div>
       </div>
     </div>

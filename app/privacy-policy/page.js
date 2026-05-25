@@ -46,7 +46,7 @@ function page() {
         'We would like to hear from you if you have any questions or complaints regarding our privacy policy or use of your information',
 
       title2: '',
-      description2: 'Please contact us at contact@solidrunexpress.com',
+      description2: 'Please contact us at solidrunexpress@gmail.com',
     },
   ];
 

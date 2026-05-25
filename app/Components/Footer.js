@@ -147,11 +147,11 @@ function Footer() {
           </p>
           <div className="flex flex-wrap items-center gap-6">
             <a
-              href="mailto:contact@solidrunexpress.com"
+              href="mailto:solidrunexpress@gmail.com"
               className="flex items-center gap-2 text-white/30 hover:text-white/60 text-xs transition-colors"
             >
               <MdEmail className="text-secondary" />
-              contact@solidrunexpress.com
+              solidrunexpress@gmail.com
             </a>
           </div>
         </div>

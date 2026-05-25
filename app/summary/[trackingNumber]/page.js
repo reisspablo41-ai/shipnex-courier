@@ -53,7 +53,7 @@ export default async function SummaryPage({ params }) {
                     </div>
                     <div className="text-right flex flex-col items-end">
                         <h1 className="text-2xl font-bold text-primary uppercase">Shipment Summary</h1>
-                        <p className="text-gray-500 text-sm mt-1">contact@solidrunexpress.com</p>
+                        <p className="text-gray-500 text-sm mt-1">solidrunexpress@gmail.com</p>
                         <p className="text-gray-500 text-sm">{formattedDate}</p>
                     </div>
                 </div>
@@ -151,7 +151,7 @@ export default async function SummaryPage({ params }) {
                 </div>
 
                 <div className="mt-12 text-center text-xs text-gray-400">
-                    <p>This is a system generated document. For inquiries, contact contact@solidrunexpress.com.</p>
+                    <p>This is a system generated document. For inquiries, contact solidrunexpress@gmail.com.</p>
                 </div>
             </div>
         </div>
